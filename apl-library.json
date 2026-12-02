@@ -1,0 +1,18 @@
+{
+  "name": "polyfactory",
+  "version": "1.0.0",
+  "title": "مكتبة polyfactory للغة APL",
+  "description": "مصانع بيانات الاختبار. كلمات عربية للغة APL تلف حزمة polyfactory.",
+  "entry": "polyfactory_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "polyfactory"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "polyfactory"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-polyfactory"
+}
